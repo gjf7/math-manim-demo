@@ -1,0 +1,1806 @@
+[
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+    "input_data": {
+      "input_text": "\u540c\u5b66\u4eec\uff0c\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u67f1\u548c\u5706\u9525\uff0c\u5b83\u4eec\u7684\u4f53\u79ef\u6709\u4ec0\u4e48\u5173\u7cfb\u5462\uff1f\u8ba9\u6211\u4eec\u901a\u8fc7\u4e00\u4e2a\u5012\u6c34\u5b9e\u9a8c\u6765\u627e\u51fa\u7b54\u6848\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3",
+    "final_audio": "tong-xue-men-deng-di-deng-gao-de-yuan-zhu-he-yuan-9ab09b74.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5706\u67f1\uff0c\u8fd9\u662f\u4e00\u4e2a\u4e0e\u5b83\u7b49\u5e95\u7b49\u9ad8\u7684\u5706\u9525\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3",
+    "final_audio": "zhe-shi-yi-ge-yuan-zhu-zhe-shi-yi-ge-yu-ta-deng-di-a4c38814.mp3"
+  },
+  {
+    "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u6211\u4eec\u5148\u5728\u5706\u9525\u4e2d\u88c5\u6ee1\u6c34\uff0c\u7136\u540e\u5012\u5165\u5706\u67f1\u3002\u7b2c\u4e00\u6b21\u5012\u5b8c\uff0c\u6c34\u53ea\u586b\u5230\u4e86\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3",
+    "final_audio": "wo-men-xian-zai-yuan-zhui-zhong-zhuang-man-shui-d9e99aad.mp3"
+  },
+  {
+    "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+    "input_data": {
+      "input_text": "\u518d\u88c5\u6ee1\u4e00\u6b21\u5706\u9525\uff0c\u7b2c\u4e8c\u6b21\u5012\u5165\u5706\u67f1\u3002\u6c34\u9762\u5230\u4e86\u4e09\u5206\u4e4b\u4e8c\u7684\u4f4d\u7f6e\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3",
+    "final_audio": "zai-zhuang-man-yi-ci-yuan-zhui-di-er-ci-dao-ru-7a106c60.mp3"
+  },
+  {
+    "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+    "input_data": {
+      "input_text": "\u6700\u540e\u518d\u6765\u4e00\u6b21\uff0c\u7b2c\u4e09\u6b21\u628a\u5706\u9525\u7684\u6c34\u5012\u5165\u5706\u67f1\u3002\u5706\u67f1\u521a\u597d\u88ab\u5012\u6ee1\u4e86\uff01",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3",
+    "final_audio": "zui-hou-zai-lai-yi-ci-di-san-ci-ba-yuan-zhui-de-891d4819.mp3"
+  },
+  {
+    "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+    "input_data": {
+      "input_text": "\u4e09\u6b21\u5706\u9525\u7684\u6c34\u6070\u597d\u5012\u6ee1\u6574\u4e2a\u5706\u67f1\u3002\u6240\u4ee5\u5706\u67f1\u7684\u4f53\u79ef\u7b49\u4e8e\u4e09\u500d\u7684\u5706\u9525\u4f53\u79ef\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5706\u9525\u7684\u4f53\u79ef\u662f\u5706\u67f1\u7684\u4e09\u5206\u4e4b\u4e00\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3",
+    "final_audio": "san-ci-yuan-zhui-de-shui-qia-hao-dao-man-zheng-ge-230a4e6e.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3",
+    "final_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u6cbf\u7740\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u6cbf\u7740\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-yan-zhao-tong-yi-ge-fang-xiang-ping-e6b0503d.mp3",
+    "final_audio": "xian-zai-ba-ta-yan-zhao-tong-yi-ge-fang-xiang-ping-e6b0503d.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662f A\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662f A'\u3001B'\u3001C'\u3001D'\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662f A\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662f A'\u3001B'\u3001C'\u3001D'\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-39c7a016.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-39c7a016.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u7684\u65b9\u5411\u76f8\u540c\uff0c\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5e73\u79fb\u540e\uff0c\u6240\u6709\u5bf9\u5e94\u70b9\u8fde\u6210\u7684\u7ebf\u6bb5\u4e92\u76f8\u5e73\u884c\uff0c\u5e76\u4e14\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u7684\u65b9\u5411\u76f8\u540c\uff0c\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5e73\u79fb\u540e\uff0c\u6240\u6709\u5bf9\u5e94\u70b9\u8fde\u6210\u7684\u7ebf\u6bb5\u4e92\u76f8\u5e73\u884c\uff0c\u5e76\u4e14\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-8a6d327c.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-8a6d327c.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3",
+    "final_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3",
+    "final_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u7684\u65b9\u5411\u76f8\u540c\uff0c\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5e73\u79fb\u540e\uff0c\u6240\u6709\u5bf9\u5e94\u70b9\u8fde\u6210\u7684\u7ebf\u6bb5\u4e92\u76f8\u5e73\u884c\uff0c\u5e76\u4e14\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u7684\u65b9\u5411\u76f8\u540c\uff0c\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002\u4e5f\u5c31\u662f\u8bf4\uff0c\u5e73\u79fb\u540e\uff0c\u6240\u6709\u5bf9\u5e94\u70b9\u8fde\u6210\u7684\u7ebf\u6bb5\u4e92\u76f8\u5e73\u884c\uff0c\u5e76\u4e14\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-8a6d327c.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-8a6d327c.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u4e0d\u89c4\u5219\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3",
+    "final_audio": "zhe-shi-yi-ge-bu-gui-ze-si-bian-xing-8e455497.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3",
+    "final_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3",
+    "final_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3",
+    "final_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u4e00\u6761\u7ebf\u6bb5\u90fd\u662f\u5411\u53f3\u56db\u683c\u3001\u518d\u5411\u4e0a\u4e00\u683c\u8fde\u6210\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u7684\u957f\u5ea6\u4e5f\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-f8b224ac.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3",
+    "final_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3"
+  },
+  {
+    "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+    "input_data": {
+      "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3",
+    "final_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3"
+  },
+  {
+    "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+    "input_data": {
+      "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3",
+    "final_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3",
+    "final_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3",
+    "final_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3"
+  },
+  {
+    "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+    "input_data": {
+      "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3",
+    "final_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3",
+    "final_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3"
+  },
+  {
+    "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+    "input_data": {
+      "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3",
+    "final_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3"
+  },
+  {
+    "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+    "input_data": {
+      "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3",
+    "final_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3",
+    "final_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3",
+    "final_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3"
+  },
+  {
+    "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+    "input_data": {
+      "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3",
+    "final_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u5b83\u7684\u5e95\u662fa\uff0c\u9ad8\u662fh\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3",
+    "final_audio": "zhe-shi-yi-ge-ping-xing-si-bian-xing-ta-de-di-shi-e3e82bbe.mp3"
+  },
+  {
+    "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+    "input_data": {
+      "input_text": "\u5982\u679c\u628a\u5b83\u8f6c\u5316\u6210\u6211\u4eec\u719f\u6089\u7684\u957f\u65b9\u5f62\uff0c\u5c31\u66f4\u5bb9\u6613\u8ba1\u7b97\u9762\u79ef\u4e86\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3",
+    "final_audio": "ru-guo-ba-ta-zhuan-hua-cheng-wo-men-shou-xi-de-996c1e1b.mp3"
+  },
+  {
+    "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+    "input_data": {
+      "input_text": "\u5148\u6cbf\u7740\u8fd9\u6761\u9ad8\uff0c\u628a\u5de6\u8fb9\u7684\u4e09\u89d2\u5f62\u526a\u4e0b\u6765\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3",
+    "final_audio": "xian-yan-zhao-zhe-tiao-gao-ba-zuo-bian-de-san-jiao-032aad4e.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u526a\u4e0b\u6765\u7684\u4e09\u89d2\u5f62\u5e73\u79fb\u5230\u53f3\u8fb9\uff0c\u5c31\u62fc\u6210\u4e86\u4e00\u4e2a\u957f\u65b9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3",
+    "final_audio": "zai-ba-jian-xia-lai-de-san-jiao-xing-ping-yi-dao-6184b6ee.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u957f\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u5e95a\u3002\u8fd9\u4e2a\u957f\u65b9\u5f62\u7684\u5bbd\uff0c\u6b63\u597d\u7b49\u4e8e\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9ad8h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3",
+    "final_audio": "zhe-ge-chang-fang-xing-de-chang-zheng-hao-deng-yu-a7922986.mp3"
+  },
+  {
+    "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+    "input_data": {
+      "input_text": "\u957f\u65b9\u5f62\u7684\u9762\u79ef\u7b49\u4e8e\u957f\u4e58\u5bbd\uff0c\u6240\u4ee5\u5e73\u884c\u56db\u8fb9\u5f62\u7684\u9762\u79ef\u5c31\u7b49\u4e8e\u5e95\u4e58\u9ad8\uff0c\u5199\u6210\u516c\u5f0f\u5c31\u662fS\u7b49\u4e8ea h\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3",
+    "final_audio": "chang-fang-xing-de-mian-ji-deng-yu-chang-cheng-e9567adb.mp3"
+  },
+  {
+    "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+    "input_data": {
+      "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3",
+    "final_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3"
+  },
+  {
+    "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+    "input_data": {
+      "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3",
+    "final_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3"
+  },
+  {
+    "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+    "input_data": {
+      "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3",
+    "final_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3",
+    "final_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3"
+  },
+  {
+    "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+    "input_data": {
+      "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3",
+    "final_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3",
+    "final_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3"
+  },
+  {
+    "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+    "input_data": {
+      "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3",
+    "final_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3"
+  },
+  {
+    "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+    "input_data": {
+      "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3",
+    "final_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3"
+  },
+  {
+    "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+    "input_data": {
+      "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3",
+    "final_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3"
+  },
+  {
+    "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+    "input_data": {
+      "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3",
+    "final_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3",
+    "final_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3"
+  },
+  {
+    "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+    "input_data": {
+      "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3",
+    "final_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3",
+    "final_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3"
+  },
+  {
+    "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+    "input_data": {
+      "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3",
+    "final_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3"
+  },
+  {
+    "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+    "input_data": {
+      "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3",
+    "final_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3"
+  },
+  {
+    "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+    "input_data": {
+      "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3",
+    "final_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3"
+  },
+  {
+    "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+    "input_data": {
+      "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3",
+    "final_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3",
+    "final_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3"
+  },
+  {
+    "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+    "input_data": {
+      "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3",
+    "final_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3",
+    "final_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3"
+  },
+  {
+    "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+    "input_data": {
+      "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3",
+    "final_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3"
+  },
+  {
+    "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+    "input_data": {
+      "input_text": "\u5df2\u77e5\u4e00\u6761\u76f4\u7ebfAB\uff0c\u548c\u76f4\u7ebf\u5916\u4e00\u70b9C\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3",
+    "final_audio": "yi-zhi-yi-tiao-zhi-xian-ab-he-zhi-xian-wai-yi-dian-933939d2.mp3"
+  },
+  {
+    "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+    "input_data": {
+      "input_text": "\u4e0b\u9762\u6211\u4eec\u7528\u76f4\u5c3a\u548c\u5706\u89c4\uff0c\u8fc7\u70b9C\u4f5c\u76f4\u7ebfAB\u7684\u5e73\u884c\u7ebf\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3",
+    "final_audio": "xia-mian-wo-men-yong-zhi-chi-he-yuan-gui-guo-dian-87eacde8.mp3"
+  },
+  {
+    "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+    "input_data": {
+      "input_text": "\u5148\u8fc7\u70b9C\u4f5c\u4e00\u6761\u76f4\u7ebf\uff0c\u4e0e\u76f4\u7ebfAB\u76f8\u4ea4\u4e8e\u70b9E\uff0c\u5e76\u5411\u4e0a\u5ef6\u957f\u5230\u70b9F\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3",
+    "final_audio": "xian-guo-dian-czuo-yi-tiao-zhi-xian-yu-zhi-xian-ef946553.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u6837\u5c31\u5f97\u5230\u4e00\u4e2a\u89d2\uff0c\u4e0b\u9762\u8981\u5728\u70b9C\u5904\u4f5c\u51fa\u548c\u5b83\u76f8\u7b49\u7684\u540c\u4f4d\u89d2\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3",
+    "final_audio": "zhe-yang-jiu-de-dao-yi-ge-jiao-xia-mian-yao-zai-ff4c6963.mp3"
+  },
+  {
+    "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+    "input_data": {
+      "input_text": "\u5728\u70b9C\u5904\u4f5c\u89d2\uff0c\u4f7f\u89d2FCD\u7b49\u4e8e\u89d2CEB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3",
+    "final_audio": "zai-dian-cchu-zuo-jiao-shi-jiao-fcddeng-yu-jiao-d613c722.mp3"
+  },
+  {
+    "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+    "input_data": {
+      "input_text": "\u518d\u628a\u8fd9\u6761\u5c04\u7ebf\u53cd\u5411\u5ef6\u957f\uff0c\u5f97\u5230\u76f4\u7ebfCD\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3",
+    "final_audio": "zai-ba-zhe-tiao-she-xian-fan-xiang-yan-chang-de-42440e44.mp3"
+  },
+  {
+    "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+    "input_data": {
+      "input_text": "\u56e0\u4e3a\u540c\u4f4d\u89d2\u76f8\u7b49\uff0c\u4e24\u76f4\u7ebf\u5e73\u884c\uff0c\u6240\u4ee5\u76f4\u7ebfCD\u5e73\u884c\u4e8e\u76f4\u7ebfAB\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3",
+    "final_audio": "yin-wei-tong-wei-jiao-xiang-deng-liang-zhi-xian-603b4229.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u5b83\u5411\u540c\u4e00\u4e2a\u65b9\u5411\u5e73\u79fb\u4e00\u6bb5\u8ddd\u79bb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3",
+    "final_audio": "xian-zai-ba-ta-xiang-tong-yi-ge-fang-xiang-ping-yi-f45e136e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u8fd9\u4e2a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u8fd9\u4e2a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-zhe-ge-si-bian-xing-xiang-you-ping-yi-8f2db51e.mp3",
+    "final_audio": "xian-zai-ba-zhe-ge-si-bian-xing-xiang-you-ping-yi-8f2db51e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u8fd9\u4e2a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u8fd9\u4e2a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-zhe-ge-si-bian-xing-xiang-you-ping-yi-8f2db51e.mp3",
+    "final_audio": "xian-zai-ba-zhe-ge-si-bian-xing-xiang-you-ping-yi-8f2db51e.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-si-bian-xing-xiang-you-ping-yi-de-dao-accc8e6b.mp3",
+    "final_audio": "xian-zai-ba-si-bian-xing-xiang-you-ping-yi-de-dao-accc8e6b.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3"
+  },
+  {
+    "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u8fd9\u662f\u4e00\u4e2a\u56db\u8fb9\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3",
+    "final_audio": "zhe-shi-yi-ge-si-bian-xing-b4170ad0.mp3"
+  },
+  {
+    "input_text": "\u73b0\u5728\u628a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+    "input_data": {
+      "input_text": "\u73b0\u5728\u628a\u56db\u8fb9\u5f62\u5411\u53f3\u5e73\u79fb\uff0c\u5f97\u5230\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "xian-zai-ba-si-bian-xing-xiang-you-ping-yi-de-dao-accc8e6b.mp3",
+    "final_audio": "xian-zai-ba-si-bian-xing-xiang-you-ping-yi-de-dao-accc8e6b.mp3"
+  },
+  {
+    "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+    "input_data": {
+      "input_text": "\u628a\u5e73\u79fb\u540e\u7684\u56fe\u5f62\u79fb\u56de\u53bb\uff0c\u6211\u4eec\u53d1\u73b0\u5b83\u80fd\u548c\u539f\u6765\u7684\u56fe\u5f62\u5b8c\u5168\u91cd\u5408\u3002\u8bf4\u660e\u7ecf\u8fc7\u5e73\u79fb\u540e\uff0c\u56fe\u5f62\u7684\u5f62\u72b6\u548c\u5927\u5c0f\u90fd\u6ca1\u6709\u6539\u53d8\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3",
+    "final_audio": "ba-ping-yi-hou-de-tu-xing-yi-hui-qu-wo-men-fa-xian-5a96b61c.mp3"
+  },
+  {
+    "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+    "input_data": {
+      "input_text": "\u518d\u6765\u770b\u5404\u4e2a\u9876\u70b9\uff0c\u539f\u6765\u7684\u9876\u70b9\u5206\u522b\u662fA\u3001B\u3001C\u3001D\uff0c\u5e73\u79fb\u540e\u5bf9\u5e94\u7684\u662fA\u6487\u513f\u3001B\u6487\u513f\u3001C\u6487\u513f\u3001D\u6487\u513f\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3",
+    "final_audio": "zai-lai-kan-ge-ge-ding-dian-yuan-lai-de-ding-dian-8013e02e.mp3"
+  },
+  {
+    "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+    "input_data": {
+      "input_text": "\u628a\u6bcf\u4e00\u7ec4\u5bf9\u5e94\u70b9\u8fde\u63a5\u8d77\u6765\uff0c\u53ef\u4ee5\u770b\u5230\u8fd9\u4e9b\u7ebf\u6bb5\u65b9\u5411\u76f8\u540c\uff0c\u90fd\u662f\u6c34\u5e73\u7684\uff0c\u6240\u4ee5\u5b83\u4eec\u4e92\u76f8\u5e73\u884c\u3002\u518d\u770b\u4e00\u770b\uff0c\u6bcf\u7ec4\u5bf9\u5e94\u70b9\u4e4b\u95f4\u7684\u8ddd\u79bb\u90fd\u662f\u56db\u683c\uff0c\u6240\u4ee5\u8fd9\u4e9b\u7ebf\u6bb5\u957f\u5ea6\u76f8\u7b49\u3002",
+      "service": "edge_tts",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "+0%"
+    },
+    "original_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3",
+    "final_audio": "ba-mei-yi-zu-dui-ying-dian-lian-jie-qi-lai-ke-yi-fab12586.mp3"
+  }
+]

@@ -1,0 +1,27 @@
+[project]
+name = "cone-cylinder-volume"
+version = "0.1.0"
+description = "Manim 动画：演示等高等底圆锥与圆柱的体积关系（1:3）"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "manim>=0.20.1",
+    "manim-voiceover>=0.3.7",
+    "edge-tts>=7.0.0",
+    "setuptools<78",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.10",
+]
